@@ -15,7 +15,7 @@
 
 [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
-[Energy Economy (various)] (https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy) Including dotted line
+[Energy Economy (various)](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy) Including dotted line
 
 ### Pie Chart
 
