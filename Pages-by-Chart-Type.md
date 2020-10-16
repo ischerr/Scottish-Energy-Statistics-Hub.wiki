@@ -29,7 +29,7 @@
 
 ### Stacked area
 
-[Energy sector exports] (https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
+[Energy sector exports](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
 
 ### Horizontal bar
 
