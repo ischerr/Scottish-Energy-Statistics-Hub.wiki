@@ -21,7 +21,7 @@
 
 [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
-[Energy Economy (various)](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy) Including dotted line
+[Energy Economy (various)](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy) (Including dotted line)
 
 [Energy Supply Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnSupplyEmissions) (3 Lines)
 
@@ -45,13 +45,19 @@
 
 [CHP Schemes](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
 
+[Household energy intensity](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HouseholdIntensity)
+
+[Energy productivity of industry and services](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=IndustrySevicesProductivity)
+
 ### Pie/Doughnut Chart
 
-[Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption)
+[Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
 
-[Simplified flow chart](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance) Doughnut & Pie
+[Simplified flow chart](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance) (Doughnut & Pie together)
 
-[Low Carbon Economy](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=LowCarbonEconomy)
+[Low Carbon Economy](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=LowCarbonEconomy) (Doughnut)
+
+[Household Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HHoldEnConsumption)
 
 
 
@@ -106,6 +112,8 @@
 [Heat Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatyConsumption) (Includes Baseline and % change)
 
 [Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
+
+[Transport Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=TransportEnConsumption) (Includes Baseline and % change)
 ### Maps
 
 [Ren Elec Gen LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen)
