@@ -1,29 +1,20 @@
-### Target Line Charts
-
-
-* [Renewable Energy Target](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=RenEnTgt) (2 Targets)
-
-* [Energy productivity target progress](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
-
-* [Greenhouse gas emissions](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=GHGEmissions) (3 Targets)
-
-* [Carbon Productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=CarbonProd)
-
-* [Renewable Electricity Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecTarget)
-
-* [Renewable Heat Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeat)
-
-* [Operating community renewable capacity](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables)
-
-* [Energy Consumption Target](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnConsumptionTgt) (Goes Negative)
-
 ### Line Charts
-
-* [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
 * [Energy Economy (various)](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy) (Including dotted line)
 
 * [Energy Supply Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnSupplyEmissions) (3 Lines)
+
+* [Restricted Meters](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=RestrictedPPM) (With dropdown)
+
+* [Daily Energy Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=DailyDemand) (With Time selection)
+
+* [Imports Exports](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With net value annotation)
+
+* [Covid 19 Elec Daily Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Elec) (With annotations)
+
+* [Value of Fossil Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasServicesAssets) (Goes Negative)
+
+* [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
 * [Low Carbon vs Fossil Fuels & Nuclear vs Renewables](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=ElecGen)
 
@@ -71,15 +62,7 @@
 
 * [Energy Supplier Switching](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=EnSupplySwitch)
 
-* [Restricted Meters](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=RestrictedPPM) (With dropdown)
-
-* [Daily Energy Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=DailyDemand) (With Time selection)
-
-* [Imports Exports](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With net value annotation)
-
 * [Scottish Generation Meeting Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ScotGenDemand)
-
-* [Covid 19 Elec Daily Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Elec) (With annotations)
 
 * [Covid 19 Elec Half Hourly Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Settlement)
 
@@ -91,47 +74,53 @@
 
 * [Oil Gas GVA](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasGVA)
 
-* [Value of Fossil Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasServicesAssets) (Goes Negative)
-
 * [Coal Production](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=CoalProd)
 
-### Pie/Doughnut Chart
+### Target Line Charts
 
-* [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
 
-* [Simplified flow chart](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance) (Doughnut & Pie together)
+* [Renewable Energy Target](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=RenEnTgt) (2 Targets)
 
-* [Low Carbon Economy](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=LowCarbonEconomy) (Doughnut)
+* [Greenhouse gas emissions](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=GHGEmissions) (3 Targets)
 
-* [Household Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HHoldEnConsumption)
+* [Energy Consumption Target](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnConsumptionTgt) (Goes Negative)
 
-* [ECO Measures Obligations](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=ECOMeasures)
+* [Energy productivity target progress](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
-* [Primary Heating Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=PrimaryHeating)
+* [Carbon Productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=CarbonProd)
 
-* [Complaints](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=Complaints)
-### Sankey
+* [Renewable Electricity Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecTarget)
 
-* [Energy balance](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance)
+* [Renewable Heat Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeat)
 
-### Stacked area
-
-* [Energy sector exports](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
-
-* [Ren Elec Cap by tech](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecCapacity)
-
-* [ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs)
-
-* [CHP Energy generated](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
-
-* [Gas Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGridhttps://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid) (With Time selection) 
-
-* [Primary Energy](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=PrimaryOilGas)
+* [Operating community renewable capacity](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables)
 
 ### Horizontal bars
 
 * [GHG by source sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=GHGEmissions) (with arrow)
+* [Renewable Electricity Sources](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecSources) (100% Proportion)
 
+* [Renewable Heat](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeatTech) (WITH DROPDOWN MENUS)
+
+* [Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=DomesticRHI) (Proportion)
+
+* [Non-Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=NonDomRHI) (Grouped & Proportion)
+
+* [COLO](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables) (Includes stacked bar with target line)
+* [Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnergyConsumption) (Includes Baseline and % change)
+
+* [Electricity Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=ElecConsumption) (Includes Baseline and % change)
+
+* [Heat Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatyConsumption) (Includes Baseline and % change)
+
+* [Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
+
+* [Transport Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=TransportEnConsumption) (Includes Baseline and % change)
+* [Non-Dom EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=NonDomEPCs) (Categories)
+* [Fuel Poverty](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=FuelPoverty) (Breakdown includes annotations)
+
+* [Covid 19 Survey](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=C19Survey) (Lots of Text)
+* [Imports Exports Quarterly](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With dropdown)
 * [Renewable Electricity Target Calculation](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecTarget)
 
 * [Electricity Generation](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=ElecGen) (Including animation)
@@ -144,33 +133,14 @@
 
 * [Electricity Consumption by Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=ElecConsumptionFuel)
 
-* [Renewable Electricity Sources](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecSources) 100% Proportion
-
-* [Renewable Heat](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeatTech) (WITH DROPDOWN MENUS)
-
-* [Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=DomesticRHI) (Proportion)
-
-* [Non-Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=NonDomRHI) (Grouped & Proportion)
-
-* [COLO](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables) (Includes stacked bar with target line)
 
 * [District Heat Networks](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=DistrictHeat)
 
-* [Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnergyConsumption) (Includes Baseline and % change)
-
-* [Electricity Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=ElecConsumption) (Includes Baseline and % change)
-
-* [Heat Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatyConsumption) (Includes Baseline and % change)
-
-* [Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
-
-* [Transport Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=TransportEnConsumption) (Includes Baseline and % change)
 
 * [Domestic EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=DomEPCs)
 
 * [Loft Insulation](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=LoftInsulation)
 
-* [Non-Dom EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=NonDomEPCs) (Categories)
 
 * [Electricity Bill Prices breakdown](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=ElecBillPrices)
 
@@ -178,9 +148,6 @@
 
 * [Dual Fuel Bill Breakdown](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=DualFuelBreakdown)
 
-* [Fuel Poverty](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=FuelPoverty) (Breakdown includes annotations)
-
-* [Covid 19 Survey](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=C19Survey) (Lots of Text)
 
 * [Market Structure - Shares ](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=MarketStructure)
 
@@ -188,7 +155,7 @@
 
 * [Electricity System Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=MaxSupplyPeakDemand)
 
-* [Imports Exports Quarterly](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With dropdown)
+
 
 * [Electricity Storage](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecStorage)
 
@@ -205,13 +172,46 @@
 * [Covid 19 Elec Daily Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Elec)
 
 * [Covid 19 Gas](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Gas)
+
+
+### Pie/Doughnut Chart
+
+* [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
+
+* [Simplified flow chart](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance) (Doughnut & Pie together)
+
+* [Low Carbon Economy](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=LowCarbonEconomy) (Doughnut)
+
+* [Household Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HHoldEnConsumption)
+
+* [ECO Measures Obligations](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=ECOMeasures)
+
+* [Primary Heating Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=PrimaryHeating)
+
+* [Complaints](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=Complaints)
+
+
+### Stacked area
+* [Gas Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGridhttps://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid) (With Time selection) 
+* [Energy sector exports](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
+
+* [Ren Elec Cap by tech](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecCapacity)
+
+* [ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs)
+
+* [CHP Energy generated](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
+
+* [Primary Energy](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=PrimaryOilGas)
+
+
 ### Maps
+* [ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs) (With Dropdown Menus)
+
+* [Oil Gas Employment](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasEmployment) (UK Regions)
 
 * [Ren Elec Gen LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen)
 
 * [Ren Elec Cap LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecCapacity)
-
-* [ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs) (With Dropdown Menus)
 
 * [Total final energy consumption by local authority](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnergyConsumption)
 
@@ -227,7 +227,11 @@
 
 * [Non Gas-grid](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid)
 
-* [Oil Gas Employment](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasEmployment) (UK Regions)
+
+
+### Sankey
+
+* [Energy balance](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance)
 
 ### Other
 
