@@ -9,8 +9,13 @@
 
 [Carbon Productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=CarbonProd)
 
-
 [Renewable Electricity Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecTarget)
+
+[Renewable Heat Target](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeat)
+
+[Operating community renewable capacity](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables)
+
+[Energy Consumption Target](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnConsumptionTgt) (Goes Negative)
 
 ### Line without Target
 
@@ -26,11 +31,29 @@
 
 [Displaced Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=DisplacedEmissions)
 
-### Pie Chart
+[Electricity Greenhouse Gas Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=GHGElec)
+
+[Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=DomesticRHI)
+
+[Heat Greenhouse Gas Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=GHGHeat
+
+[Biofuels](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=Biofuels)
+
+[Transport Greenhouse Gas Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=GHGTransport)
+
+[Value of Renewable Services and  Assets](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=RenServicesAssets)
+
+[CHP Schemes](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
+
+### Pie/Doughnut Chart
 
 [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption)
 
 [Simplified flow chart](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance) Doughnut & Pie
+
+[Low Carbon Economy](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=LowCarbonEconomy&Chart=LowCarbonEconomy)
+
+
 
 ### Sankey
 
@@ -41,6 +64,12 @@
 [Energy sector exports](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
 
 [Ren Elec Cap by tech](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecCapacity)
+
+[ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs)
+
+[CHP Energy generated](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
+
+
 
 ### Horizontal bars
 
@@ -60,10 +89,36 @@
 
 [Renewable Electricity Sources](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecSources) 100% Proportion
 
+[Renewable Heat](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=RenHeatTech) (WITH DROPDOWN MENUS)
+
+[Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=DomesticRHI) (Proportion)
+
+[Non-Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=NonDomRHI) (Grouped & Proportion)
+
+[COLO](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=LocalRenewables) (Includes stacked bar with target line)
+
+[District Heat Networks](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=DistrictHeat)
+
+[Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnergyConsumption) (Includes Baseline and % change)
+
+[Electricity Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=ElecConsumption) (Includes Baseline and % change)
+
+[Heat Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatyConsumption) (Includes Baseline and % change)
+
+[Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
 ### Maps
 
 [Ren Elec Gen LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen)
 
 [Ren Elec Cap LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecCapacity)
 
+[ULEVs](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=ULEVs) (With Dropdown Menus)
+
+[Total final energy consumption by local authority](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnergyConsumption)
+
+[Average annual household consumption of electricity by local authority](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=ElecConsumption)
+
+[Non-electrical heat demand at Local Authority Level](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatConsumption)
+
+[Average annual household consumption of gas by local authority](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption)
 
