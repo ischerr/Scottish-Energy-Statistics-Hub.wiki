@@ -83,6 +83,18 @@
 
 * [Covid 19 Elec Half Hourly Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Settlement)
 
+* [Oil Gas Production](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasProd) 
+
+* [Oil Gas Exports](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasExports)
+
+* [Oil Gas Sales Revenue](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasRevenue)
+
+* [Oil Gas GVA](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasGVA)
+
+* [Value of Fossil Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasServicesAssets) (Goes Negative)
+
+* [Coal Production](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=CoalProd)
+
 ### Pie/Doughnut Chart
 
 * [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
@@ -112,7 +124,9 @@
 
 * [CHP Energy generated](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
 
-* [Gas Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGridhttps://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid) (With Time selection)
+* [Gas Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGridhttps://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid) (With Time selection) 
+
+* [Primary Energy](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=PrimaryOilGas)
 
 ### Horizontal bars
 
@@ -178,6 +192,12 @@
 
 * [Electricity Storage](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecStorage)
 
+* [Oil Gas Outputs](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasOutputs)
+
+* [Oil Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasConsumption)
+
+* [Oil Gas Employment](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasEmployment)
+
 ### Vertical Bars
 
 * [Market Structure - Suppliers](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=MarketStructure) (Vertical Stacked Bars with line)
@@ -206,6 +226,8 @@
 * [Restricted Meters](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=RestrictedPPM)
 
 * [Non Gas-grid](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid)
+
+* [Oil Gas Employment](https://ischerr.shinyapps.io/Reorganised/?Section=OilGas&Chart=OilGasEmployment) (UK Regions)
 
 ### Other
 
