@@ -1,4 +1,4 @@
-### Line with Target
+### Target Line Charts
 
 
 * [Renewable Energy Target](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=RenEnTgt) (2 Targets)
@@ -17,7 +17,7 @@
 
 * [Energy Consumption Target](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnConsumptionTgt) (Goes Negative)
 
-### Line without Target
+### Line Charts
 
 * [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
@@ -49,6 +49,40 @@
 
 * [Energy productivity of industry and services](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=IndustrySevicesProductivity)
 
+* [Domestic EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=DomEPCs)
+
+* [Wall Insulation](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=WallInsulation)
+
+* [Loft Insulation Schemes](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=LoftInsulation)
+
+* [Boilers](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=Boilers)
+
+* [ECO Measures](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=ECOMeasures)
+
+* [Energy Bill Payment Methods](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=BillPayments)
+
+* [Electricity Bill Prices](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=ElecBillPrices)
+
+* [Gas Bill Prices](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=GasBillPrices)
+
+* [Fixed Tariffs](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=FixedTariffs)
+
+* [Vulnerability](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=Vulnerability)
+
+* [Energy Supplier Switching](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=EnSupplySwitch)
+
+* [Restricted Meters](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=RestrictedPPM) (With dropdown)
+
+* [Daily Energy Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=DailyDemand) (With Time selection)
+
+* [Imports Exports](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With net value annotation)
+
+* [Scottish Generation Meeting Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ScotGenDemand)
+
+* [Covid 19 Elec Daily Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Elec) (With annotations)
+
+* [Covid 19 Elec Half Hourly Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Settlement)
+
 ### Pie/Doughnut Chart
 
 * [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
@@ -59,8 +93,11 @@
 
 * [Household Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HHoldEnConsumption)
 
+* [ECO Measures Obligations](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=ECOMeasures)
 
+* [Primary Heating Fuel](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=PrimaryHeating)
 
+* [Complaints](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=Complaints)
 ### Sankey
 
 * [Energy balance](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance)
@@ -75,7 +112,7 @@
 
 * [CHP Energy generated](https://ischerr.shinyapps.io/Reorganised/?Section=LocalEnergy&Chart=CHPStats)
 
-
+* [Gas Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGridhttps://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid) (With Time selection)
 
 ### Horizontal bars
 
@@ -114,6 +151,40 @@
 * [Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
 
 * [Transport Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=TransportEnConsumption) (Includes Baseline and % change)
+
+* [Domestic EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=DomEPCs)
+
+* [Loft Insulation](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=LoftInsulation)
+
+* [Non-Dom EPCs](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=EfficiencyMeasures&Chart=NonDomEPCs) (Categories)
+
+* [Electricity Bill Prices breakdown](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=ElecBillPrices)
+
+* [Gas Bill Prices breakdown](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=GasBillPrices)
+
+* [Dual Fuel Bill Breakdown](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=DualFuelBreakdown)
+
+* [Fuel Poverty](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=FuelPoverty) (Breakdown includes annotations)
+
+* [Covid 19 Survey](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=VulnerabilityTab&Chart=C19Survey) (Lots of Text)
+
+* [Market Structure - Shares ](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=MarketStructure)
+
+* [Complaints](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=Complaints)
+
+* [Electricity System Security](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=MaxSupplyPeakDemand)
+
+* [Imports Exports Quarterly](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecImportsExports) (With dropdown)
+
+* [Electricity Storage](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ElecStorage)
+
+### Vertical Bars
+
+* [Market Structure - Suppliers](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=MarketStructure) (Vertical Stacked Bars with line)
+
+* [Covid 19 Elec Daily Demand](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Elec)
+
+* [Covid 19 Gas](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=C19Gas)
 ### Maps
 
 * [Ren Elec Gen LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen)
@@ -129,4 +200,21 @@
 * [Non-electrical heat demand at Local Authority Level](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=HeatConsumption)
 
 * [Average annual household consumption of gas by local authority](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption)
+
+* [LA Energy Bill](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Bills&Chart=AverageBillLA)
+
+* [Restricted Meters](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=RestrictedPPM)
+
+* [Non Gas-grid](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=NonGasGrid)
+
+### Other
+
+* [Elec Gen Animation](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen) (Animation)
+
+* [Energy Customers on Non-Home Supplier](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=ConsumerChoice&Chart=EnergyNonHome) (Embedded image)
+
+* [Smart Meter Installations](https://ischerr.shinyapps.io/Reorganised/?Section=ConsumerEngagement&Subsection=Meters&Chart=SmartMeters) (Embedded image)
+
+* [Generation and Supply](https://ischerr.shinyapps.io/Reorganised/?Section=SystemSecurity&Chart=ScotGenSupply) (Network Diagram)
+
 
