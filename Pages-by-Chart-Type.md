@@ -1,4 +1,4 @@
-* ### Line with Target
+### Line with Target
 
 
 * [Renewable Energy Target](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=RenEnTgt) (2 Targets)
@@ -17,7 +17,7 @@
 
 * [Energy Consumption Target](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=EnConsumptionTgt) (Goes Negative)
 
-* ### Line without Target
+### Line without Target
 
 * [Estimated change in energy productivity](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnProd)
 
@@ -49,7 +49,7 @@
 
 * [Energy productivity of industry and services](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=IndustrySevicesProductivity)
 
-* ### Pie/Doughnut Chart
+### Pie/Doughnut Chart
 
 * [Energy Consumption by Sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnConsumption) (Pie)
 
@@ -61,11 +61,11 @@
 
 
 
-* ### Sankey
+### Sankey
 
 * [Energy balance](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnBalance)
 
-* ### Stacked area
+### Stacked area
 
 * [Energy sector exports](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=EnEconomy)
 
@@ -77,7 +77,7 @@
 
 
 
-* ### Horizontal bars
+### Horizontal bars
 
 * [GHG by source sector](https://ischerr.shinyapps.io/Reorganised/?Section=WholeSystem&Chart=GHGEmissions) (with arrow)
 
@@ -114,7 +114,7 @@
 * [Gas Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=GasConsumption) (Includes Baseline and % change)
 
 * [Transport Energy Consumption](https://ischerr.shinyapps.io/Reorganised/?Section=EnergyEfficiency&Subsection=DemandReduction&Chart=TransportEnConsumption) (Includes Baseline and % change)
-* ### Maps
+### Maps
 
 * [Ren Elec Gen LA](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenElec&Chart=RenElecGen)
 
