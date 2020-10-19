@@ -35,7 +35,7 @@
 
 [Domestic RHI](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=DomesticRHI)
 
-[Heat Greenhouse Gas Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=GHGHeat
+[Heat Greenhouse Gas Emissions](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenHeat&Chart=GHGHeat)
 
 [Biofuels](https://ischerr.shinyapps.io/Reorganised/?Section=RenLowCarbon&Subsection=RenTransport&Chart=Biofuels)
 
