@@ -2,7 +2,7 @@ For any charts that require drop down menus which are automatically populated, f
 
 **Example for Operational Capacity by Local Authority**
 
-*Global.R code:*
+*[Global.R](https://github.com/ischerr/Scottish-Energy-Statistics-Hub/blob/master/Structure/Global.R) code:*
 
 `LARenCap <- read_delim("Processed Data/Output/Renewable Capacity/LAOperationalRenCap.txt", 
                        "\t", escape_double = FALSE, trim_ws = TRUE)`
